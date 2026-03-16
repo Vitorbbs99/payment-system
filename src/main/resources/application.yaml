@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: paymentbarber
+  profiles:
+    active: dev
+
+server:
+  port: 9091
+  servlet:
+    context-path: /api/v1
+
+stripe:
+  api:
+    key: SUA_KEY_PESSOAL
+  webhook:
+    secret: KEY_WEBHOOK
+
