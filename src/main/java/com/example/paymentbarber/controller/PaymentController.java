@@ -2,7 +2,7 @@ package com.example.paymentbarber.controller;
 
 import com.example.paymentbarber.dto.PaymentRequest;
 import com.example.paymentbarber.dto.PaymentResponse;
-import com.example.paymentbarber.service.PaymentsService;
+import com.example.paymentbarber.service.payment.PaymentsService;
 import com.stripe.exception.StripeException;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

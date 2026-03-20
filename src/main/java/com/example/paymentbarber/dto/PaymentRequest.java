@@ -12,17 +12,7 @@ public class PaymentRequest {
     @NotBlank
     private String currency;
 
-    @NotBlank
-    private String cardNumber;
-
-    @NotBlank
-    private String cardExpMonth;
-
-    @NotBlank
-    private String cardExpYear;
-
-    @NotBlank
-    private String cardCvc;
+    private String name;
 
     private String description;
 }
